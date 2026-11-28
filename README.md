@@ -54,7 +54,7 @@ The command strings sent to the mount and the parsing of its replies are the ven
 
 Requirements: Windows, ASCOM Platform 6.5 or later.
 
-1. Run `HuboiFix-Setup-<version>.exe`. It needs administrator rights. It copies the driver to `C:\Program Files (x86)\Common Files\ASCOM\Telescope\HuboiFix\` and registers it.
+1. Download `HuboiFix-Setup-<version>.exe` from the [Releases](https://github.com/naixx/huboi/releases) page and run it. It needs administrator rights. The setup is not code-signed, so Windows may warn about an unknown publisher. It copies the driver to `C:\Program Files (x86)\Common Files\ASCOM\Telescope\HuboiFix\` and registers it.
 2. In your imaging program open the ASCOM chooser, pick **Hubo-i (fixed)**, and open its properties.
 3. Set the COM port (or WiFi) and the mount type. Settings are not copied from the vendor driver, so enter the site elevation and parking positions again if you use them.
 
