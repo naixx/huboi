@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x86</PlatformTarget>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AscomPlatform>C:\Program Files (x86)\Common Files\ASCOM\Platform\v6</AscomPlatform>
+    <AscomAttributes>C:\Windows\assembly\GAC_MSIL\ASCOM.Attributes\6.0.0.0__565de7938946fba7\ASCOM.Attributes.dll</AscomAttributes>
+  </PropertyGroup>
+</Project>

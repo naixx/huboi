@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ASCOM.HuboiFix</AssemblyName>
+    <OutputType>WinExe</OutputType>
+    <PlatformTarget>x86</PlatformTarget>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ASCOM.Utilities">
+      <HintPath>$(AscomPlatform)\ASCOM.Utilities.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ASCOM.Exceptions">
+      <HintPath>$(AscomPlatform)\ASCOM.Exceptions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ASCOM.Attributes">
+      <HintPath>$(AscomAttributes)</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
